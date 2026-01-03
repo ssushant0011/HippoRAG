@@ -17,7 +17,7 @@ setuptools.setup(
     python_requires=">=3.10",
     install_requires=[
         "torch==2.5.1",
-        "transformers==4.45.2",
+        "transformers==4.53.0",
         "vllm==0.6.6.post1",
         "openai==1.58.1",
         "gritlm==1.0.2",
